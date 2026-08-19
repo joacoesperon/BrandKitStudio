@@ -1,0 +1,64 @@
+[
+  {
+    "id": "busy_professional",
+    "name": "Busy Professional",
+    "description": "Works long hours, drinks coffee out of habit more than ritual, and has quietly given up on the mediocre bag from the grocery store without knowing there's a better default.",
+    "pain_points": [
+      "no time to research good coffee",
+      "tired of bad grocery-store bags",
+      "doesn't want to become a 'coffee person'"
+    ],
+    "desires": [
+      "a genuinely better cup with zero extra effort",
+      "something that just shows up and works",
+      "small daily upgrade to an otherwise packed routine"
+    ],
+    "motivations": [
+      "wants their one reliable comfort to actually be good",
+      "values convenience over ceremony",
+      "likes feeling like they upgraded something without trying hard"
+    ],
+    "objections": [
+      "is this actually going to taste different?",
+      "another subscription to manage?",
+      "what if I don't like a bag — can I skip it?"
+    ],
+    "language_sample": "I don't need to know anything about coffee, I just want the stuff in my kitchen to stop being disappointing.",
+    "ad_angles": [
+      "Effortless upgrade: 'Same morning, better coffee' — no new ritual required",
+      "Freshness contrast: roasted-this-week vs. the bag that's been on a shelf for months",
+      "Low commitment: skip or pause anytime, framed against subscription fatigue"
+    ]
+  },
+  {
+    "id": "curious_home_brewer",
+    "name": "Curious Home Brewer",
+    "description": "Owns a pour-over or French press, enjoys the process, but is bored of buying the same one or two bags on repeat and wants variety without doing the research themselves.",
+    "pain_points": [
+      "decision fatigue picking new beans",
+      "unsure which origins/roasts they'll actually like",
+      "hard to find genuinely fresh beans locally"
+    ],
+    "desires": [
+      "discover new origins without guesswork",
+      "learn a bit about what they're drinking",
+      "consistently fresh beans, not warehouse-aged"
+    ],
+    "motivations": [
+      "enjoys the ritual, not just the caffeine",
+      "likes learning and having something to talk about",
+      "wants to feel like they have good taste, earned easily"
+    ],
+    "objections": [
+      "will the rotation actually be different each time?",
+      "what if a bag isn't to my taste?",
+      "is 48-hour roasting actually meaningfully better?"
+    ],
+    "language_sample": "I like the process of brewing, I just don't want to be the one doing all the research on which beans are worth trying.",
+    "ad_angles": [
+      "Discovery: a new farm/origin every season, with tasting notes included",
+      "Freshness education: what 48-hour roasting actually changes in the cup",
+      "Ritual, not routine: the brew guide turns the subscription into a small weekly moment"
+    ]
+  }
+]

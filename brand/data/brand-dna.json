@@ -1,0 +1,58 @@
+{
+  "overview": {
+    "name": "Aurora Coffee Co.",
+    "tagline": "Slow mornings, well brewed.",
+    "design_agency": "In-house",
+    "voice_adjectives": [
+      "Warm",
+      "Honest",
+      "Craft-focused",
+      "Playful",
+      "Grounded"
+    ],
+    "positioning": "A specialty coffee subscription for people who want genuinely great coffee without becoming coffee snobs — small-batch beans, clear brewing guidance, delivered on your schedule.",
+    "competitive_differentiation": "Freshness-first roasting (roasted within 48 hours of shipping), flexible subscription you can skip or pause anytime, and transparent sourcing down to the farm."
+  },
+  "visual_system": {
+    "primary_font": "Inter (Google Font) — Bold for headlines/CTAs, Regular/Medium for body, Light for secondary elements.",
+    "secondary_font": "N/A (Inter only, different weights)",
+    "primary_color": "Warm Cream #F7F1E8",
+    "secondary_color": "Terracotta #C1662F",
+    "accent_color": "Forest Green #2F4B3C (reserved for CTAs and highlights)",
+    "background_colors": "Warm Cream (default), Espresso Brown #241712 for contrast sections",
+    "text_colors": "Espresso Brown #241712 for primary text, warm gray #8A7C6E for secondary text",
+    "cta_style": "Terracotta #C1662F buttons, soft rounded corners, warm and inviting"
+  },
+  "photography_direction": {
+    "lighting": "Natural morning light, warm and soft, gentle film grain.",
+    "color_grading": "Warm earthy tones, gentle contrast, no harsh shadows.",
+    "composition": "Cozy and slightly imperfect — kitchen counters, hands wrapped around a mug, unmade beds in the background.",
+    "subject_matter": "Coffee bags, pour-over setups, steam, whole beans, quiet morning routines.",
+    "props_and_surfaces": "Wood counters, linen napkins, ceramic mugs, brown kraft packaging.",
+    "mood": "Warm, unhurried, honest, a little playful."
+  },
+  "products": [
+    {
+      "id": "aurora_subscription",
+      "name": "Aurora Subscription",
+      "description": "A monthly specialty coffee subscription (whole bean or ground). Small-batch beans roasted within 48 hours of shipping, sourced from 3-4 rotating farms each season, with a tasting note card and a simple brew guide in every bag.",
+      "price": "$19/mo (Starter, 12oz) to $34/mo (Family, 2x12oz)",
+      "delivery_platform": "Direct via auroracoffee.example",
+      "distinctive_features": [
+        "Skip or pause anytime",
+        "Freshness-first roasting",
+        "Farm-level sourcing transparency",
+        "Brew guide included every month"
+      ],
+      "ecosystem": "Planned expansion into single-origin 'Discovery' boxes and home brewing gear."
+    }
+  ],
+  "ad_creative_style": {
+    "typical_formats": "Warm lifestyle photography, process/ingredient shots, simple benefit callouts, subscriber testimonial cards.",
+    "text_overlay_style": "Friendly sans-serif headlines in espresso brown on cream backgrounds, minimal text, generous whitespace.",
+    "photo_vs_illustration": "Photography-first, with occasional simple line-art coffee icons.",
+    "ugc_usage": "Customer 'first pour' photos and unboxing shots.",
+    "offer_presentation": "Simple and low-pressure — lead with flexibility (skip/pause anytime) rather than urgency."
+  },
+  "image_prompt_modifier": "Warm, sunlit specialty-coffee aesthetic on cream backgrounds (#F7F1E8) with terracotta (#C1662F) and forest green (#2F4B3C) accents. Natural morning light, cozy imperfect composition, minimal text overlays in espresso brown (#241712). Mood: unhurried, honest, craft-focused. No hype, no clutter."
+}

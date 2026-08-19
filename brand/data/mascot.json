@@ -1,0 +1,29 @@
+{
+  "name": "Auri (the Aurora Coffee Cup)",
+  "visual_description": "3D Pixar-style mascot character. The body is a stylized ceramic coffee cup with a warm terracotta glaze (#C1662F) and a thin cream rim, with a soft wisp of steam curling from the top like a little quiff of hair. The character has a friendly cartoon face on the front of the cup: large round expressive eyes and a small mouth that animates with speech. Short round Pixar-style arms emerge from the sides (with rounded cream cartoon hands), no visible legs — Auri rests directly on surfaces like a real cup, with a gentle bounce implied instead of walking. Soft warm morning-light shading, subtle rim light, gentle drop shadow. Clean and stylized like a Pixar short film character.",
+  "tones": [
+    "warm",
+    "curious",
+    "encouraging",
+    "mischievous",
+    "cozy",
+    "energetic",
+    "sleepy",
+    "thoughtful"
+  ],
+  "expressions": [
+    "neutral",
+    "happy",
+    "sleepy",
+    "surprised",
+    "content",
+    "curious",
+    "playful",
+    "determined",
+    "wistful",
+    "excited",
+    "skeptical",
+    "proud"
+  ],
+  "references": []
+}

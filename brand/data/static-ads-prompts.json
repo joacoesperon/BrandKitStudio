@@ -1,0 +1,71 @@
+{
+  "brand": "Aurora Coffee Co.",
+  "product": "Aurora Subscription — monthly specialty coffee subscription",
+  "generated_at": "2026-08-19T00:00:00Z",
+  "prompts": [
+    {
+      "template_number": 1,
+      "template_name": "headline",
+      "prompt": "Warm, sunlit specialty-coffee aesthetic on cream backgrounds (#F7F1E8) with terracotta (#C1662F) and forest green (#2F4B3C) accents. Natural morning light, cozy imperfect composition, minimal text overlays in espresso brown (#241712). Mood: unhurried, honest, craft-focused. No hype, no clutter. Create: a static ad with a Warm Cream (#F7F1E8) background. Top third: large bold espresso-brown sans-serif headline reading \"Coffee That Tastes Like It Was Roasted This Week\". Below in smaller warm gray text: \"Because it was. Small-batch beans, shipped within 48 hours of roasting.\". Bottom half: a top-down shot of a pour-over setup on a wood counter, steam rising, morning light streaming in from the side. Aurora Coffee Co. wordmark bottom right in espresso brown. Clean, warm, editorial. 4:5 aspect ratio.",
+      "aspect_ratio": "4:5",
+      "needs_product_images": false,
+      "notes": "Core headline test. Tests text rendering quality."
+    },
+    {
+      "template_number": 2,
+      "template_name": "offer-promotion",
+      "prompt": "Warm, sunlit specialty-coffee aesthetic on cream backgrounds (#F7F1E8) with terracotta (#C1662F) and forest green (#2F4B3C) accents. Natural morning light, cozy imperfect composition, minimal text overlays in espresso brown (#241712). Mood: unhurried, honest, craft-focused. No hype, no clutter. Create: a promotional ad with a split background — top 60% Warm Cream (#F7F1E8), bottom 40% Espresso Brown (#241712) with a soft terracotta gradient line dividing them. Center where the sections meet: a coffee bag mockup with a simple kraft-paper label. Top text in espresso brown: \"Your First Bag Is On Us\". Bottom text in cream: \"Then $19/mo. Skip or pause anytime.\" Small terracotta CTA pill: \"Start My Subscription\". 9:16 aspect ratio.",
+      "aspect_ratio": "9:16",
+      "needs_product_images": false,
+      "notes": "Offer-led hook."
+    },
+    {
+      "template_number": 3,
+      "template_name": "features-benefits",
+      "prompt": "Warm, sunlit specialty-coffee aesthetic on cream backgrounds (#F7F1E8) with terracotta (#C1662F) and forest green (#2F4B3C) accents. Natural morning light, cozy imperfect composition, minimal text overlays in espresso brown (#241712). Mood: unhurried, honest, craft-focused. No hype, no clutter. Create: a features layout on a Warm Cream (#F7F1E8) background. Headline top center in espresso brown: \"Everything a Great Cup Needs, Nothing It Doesn't\". Below, three simple columns each with a small forest-green line icon and one line of text: a bean icon — \"Roasted within 48 hours\", a calendar icon — \"Skip or pause anytime\", a map-pin icon — \"Farm-level sourcing\". Bottom: small product shot of the coffee bag centered. 4:5 aspect ratio.",
+      "aspect_ratio": "4:5",
+      "needs_product_images": false,
+      "notes": "Feature/benefit breakdown."
+    },
+    {
+      "template_number": 4,
+      "template_name": "testimonial",
+      "prompt": "Warm, sunlit specialty-coffee aesthetic on cream backgrounds (#F7F1E8) with terracotta (#C1662F) and forest green (#2F4B3C) accents. Natural morning light, cozy imperfect composition, minimal text overlays in espresso brown (#241712). Mood: unhurried, honest, craft-focused. No hype, no clutter. Create: a vertical UGC-style testimonial ad. Background: a cozy kitchen counter photo, warm natural light, a mug of coffee and an Aurora bag slightly out of focus in the foreground. Overlaid near the top, a simple rounded cream text card with an espresso-brown quote: \"I didn't think a subscription would actually taste different. It does.\" Below the quote in smaller text: \"— Aurora subscriber, 6 months in\". 9:16 aspect ratio.",
+      "aspect_ratio": "9:16",
+      "needs_product_images": false,
+      "notes": "Social proof / UGC framing."
+    },
+    {
+      "template_number": 5,
+      "template_name": "bullet-points",
+      "prompt": "Warm, sunlit specialty-coffee aesthetic on cream backgrounds (#F7F1E8) with terracotta (#C1662F) and forest green (#2F4B3C) accents. Natural morning light, cozy imperfect composition, minimal text overlays in espresso brown (#241712). Mood: unhurried, honest, craft-focused. No hype, no clutter. Create: a Warm Cream (#F7F1E8) background with a photo of whole coffee beans scattered across the left third. Right two-thirds: headline \"Why People Stick Around\" in espresso brown, followed by four short bullet lines each with a small terracotta dot: \"Roasted within 48 hours of shipping\", \"3-4 rotating farms every season\", \"Skip or pause with one tap\", \"A brew guide in every bag\". 4:5 aspect ratio.",
+      "aspect_ratio": "4:5",
+      "needs_product_images": false,
+      "notes": "Scannable bullet list format."
+    },
+    {
+      "template_number": 6,
+      "template_name": "benefit-checklist",
+      "prompt": "Warm, sunlit specialty-coffee aesthetic on cream backgrounds (#F7F1E8) with terracotta (#C1662F) and forest green (#2F4B3C) accents. Natural morning light, cozy imperfect composition, minimal text overlays in espresso brown (#241712). Mood: unhurried, honest, craft-focused. No hype, no clutter. Create: a square ad on Espresso Brown (#241712) background. Centered headline in cream: \"A Subscription That Respects Your Kitchen\". Below, a simple checklist in cream text with terracotta checkmarks: \"No hidden fees\", \"No forced flavors you didn't pick\", \"No guilt if you skip a month\", \"No stale beans, ever\". Bottom: small Aurora wordmark. 1:1 aspect ratio.",
+      "aspect_ratio": "1:1",
+      "needs_product_images": false,
+      "notes": "Checklist / objection-handling format."
+    },
+    {
+      "template_number": 7,
+      "template_name": "how-it-works",
+      "prompt": "Warm, sunlit specialty-coffee aesthetic on cream backgrounds (#F7F1E8) with terracotta (#C1662F) and forest green (#2F4B3C) accents. Natural morning light, cozy imperfect composition, minimal text overlays in espresso brown (#241712). Mood: unhurried, honest, craft-focused. No hype, no clutter. Create: a square 'how it works' ad on Warm Cream (#F7F1E8) background. Headline top center: \"How Aurora Works\". Below, three numbered steps left to right, each with a small forest-green circle number and one line: \"1. Pick whole bean or ground\", \"2. We roast and ship within 48 hours\", \"3. Skip, pause, or keep it coming\". Simple line-art coffee bag icon under each step. 1:1 aspect ratio.",
+      "aspect_ratio": "1:1",
+      "needs_product_images": false,
+      "notes": "Process explainer format."
+    },
+    {
+      "template_number": 8,
+      "template_name": "bold-statement",
+      "prompt": "Warm, sunlit specialty-coffee aesthetic on cream backgrounds (#F7F1E8) with terracotta (#C1662F) and forest green (#2F4B3C) accents. Natural morning light, cozy imperfect composition, minimal text overlays in espresso brown (#241712). Mood: unhurried, honest, craft-focused. No hype, no clutter. Create: a square ad, Espresso Brown (#241712) background, centered giant cream serif-leaning statement filling most of the frame: \"Most coffee is stale before it reaches you.\" Small terracotta line below in smaller text: \"Ours ships within 48 hours of roasting.\" No imagery, pure typography, generous negative space. 1:1 aspect ratio.",
+      "aspect_ratio": "1:1",
+      "needs_product_images": false,
+      "notes": "Pure-typography bold statement."
+    }
+  ]
+}
