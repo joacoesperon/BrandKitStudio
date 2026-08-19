@@ -1,14 +1,24 @@
 import { useEffect, useRef, useState } from 'react';
-import { fetchTemplates, startGeneration, getImageUrl, getWebSocketUrl } from '../lib/api';
+import {
+  fetchTemplates,
+  startGeneration,
+  getImageUrl,
+  getWebSocketUrl,
+  buildStaticPrompt,
+  parseStaticPrompts,
+  saveStaticPrompts,
+} from '../lib/api';
 import { useJob } from '../context/JobContext';
 import ImageGrid from '../components/ImageGrid';
-import { Play, Loader2, CheckCircle, AlertCircle } from 'lucide-react';
+import { Play, Loader2, CheckCircle, AlertCircle, Sparkles, ChevronDown, ChevronUp, Copy } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { Label } from '@/components/ui/label';
 import { Alert, AlertDescription } from '@/components/ui/alert';
 import { Progress } from '@/components/ui/progress';
+import { Textarea } from '@/components/ui/textarea';
+import { Separator } from '@/components/ui/separator';
 import { cn } from '@/lib/utils';
 
 interface Template {
@@ -16,6 +26,163 @@ interface Template {
   name: string;
   description: string;
   aspect_ratio: string;
+}
+
+interface DraftPrompt {
+  template_number: number;
+  template_name: string;
+  prompt: string;
+  aspect_ratio: string;
+  needs_product_images: boolean;
+  notes: string;
+}
+
+function CopyButton({ text }: { text: string }) {
+  const [copied, setCopied] = useState(false);
+  const copy = () => {
+    navigator.clipboard.writeText(text);
+    setCopied(true);
+    setTimeout(() => setCopied(false), 2000);
+  };
+  return (
+    <Button type="button" variant="secondary" size="sm" onClick={copy} className="h-7 text-xs">
+      {copied ? <CheckCircle size={12} /> : <Copy size={12} />}
+      {copied ? 'Copied!' : 'Copy'}
+    </Button>
+  );
+}
+
+function AiTemplateAssist({ onSaved }: { onSaved: () => void }) {
+  const [open, setOpen] = useState(false);
+  const [prompt, setPrompt] = useState('');
+  const [pasteRaw, setPasteRaw] = useState('');
+  const [parsed, setParsed] = useState<DraftPrompt[]>([]);
+  const [error, setError] = useState('');
+  const [loadingPrompt, setLoadingPrompt] = useState(false);
+  const [loadingParse, setLoadingParse] = useState(false);
+  const [saving, setSaving] = useState(false);
+
+  const handleBuild = async () => {
+    setLoadingPrompt(true);
+    setError('');
+    try {
+      const res = await buildStaticPrompt({});
+      setPrompt(res.prompt);
+    } catch (e) {
+      setError(String(e));
+    } finally {
+      setLoadingPrompt(false);
+    }
+  };
+
+  const handleParse = async () => {
+    setLoadingParse(true);
+    setError('');
+    try {
+      const res = await parseStaticPrompts(pasteRaw);
+      setParsed(res.prompts);
+    } catch (e) {
+      setError(String(e));
+    } finally {
+      setLoadingParse(false);
+    }
+  };
+
+  const handleSave = async () => {
+    setSaving(true);
+    setError('');
+    try {
+      await saveStaticPrompts(parsed);
+      onSaved();
+      reset();
+    } catch (e) {
+      setError(String(e));
+    } finally {
+      setSaving(false);
+    }
+  };
+
+  const reset = () => { setPrompt(''); setPasteRaw(''); setParsed([]); setError(''); setOpen(false); };
+
+  return (
+    <Card className="overflow-hidden border-primary/30 py-0 mb-6">
+      <button
+        onClick={() => setOpen((o) => !o)}
+        className="w-full flex items-center gap-2 px-4 py-3 text-left hover:bg-muted/40 transition-colors"
+      >
+        <Sparkles size={15} className="text-primary" />
+        <span className="text-sm font-medium text-primary">Generate templates with AI</span>
+        <span className="ml-auto text-xs text-muted-foreground">Claude + copy/paste — replaces the current template set</span>
+        {open ? <ChevronUp size={14} className="text-muted-foreground" /> : <ChevronDown size={14} className="text-muted-foreground" />}
+      </button>
+
+      {open && (
+        <>
+          <Separator />
+          <CardContent className="space-y-3 pt-4">
+            <p className="text-xs text-muted-foreground">
+              Generate a fresh set of ad-image prompts for your brand with Claude. Copy the prompt → paste it into{' '}
+              <span className="text-primary">claude.ai</span> → paste the JSON back below. This replaces the templates shown above.
+            </p>
+
+            {!prompt ? (
+              <Button onClick={handleBuild} disabled={loadingPrompt} size="sm">
+                {loadingPrompt ? <Loader2 size={13} className="animate-spin" /> : <Sparkles size={13} />}
+                Build prompt
+              </Button>
+            ) : (
+              <>
+                <div className="flex items-center justify-between">
+                  <span className="text-xs text-muted-foreground">Prompt ready — copy it to claude.ai</span>
+                  <CopyButton text={prompt} />
+                </div>
+                <Textarea readOnly value={prompt} rows={4} className="font-mono text-xs" />
+                <Textarea
+                  value={pasteRaw}
+                  onChange={(e) => setPasteRaw(e.target.value)}
+                  placeholder="Paste the JSON Claude returned here..."
+                  rows={4}
+                  className="font-mono text-xs"
+                />
+                {error && (
+                  <Alert variant="destructive">
+                    <AlertCircle />
+                    <AlertDescription>{error}</AlertDescription>
+                  </Alert>
+                )}
+
+                {parsed.length > 0 ? (
+                  <div className="space-y-2">
+                    <p className="text-xs text-accent">{parsed.length} templates parsed</p>
+                    {parsed.map((p) => (
+                      <div key={p.template_number} className="bg-muted/40 rounded-lg px-3 py-2 text-xs">
+                        <span className="font-mono text-muted-foreground">#{p.template_number}</span>{' '}
+                        <span className="font-medium text-foreground">{p.template_name}</span>{' '}
+                        <span className="text-muted-foreground">({p.aspect_ratio})</span>
+                      </div>
+                    ))}
+                    <div className="flex gap-2">
+                      <Button onClick={handleSave} disabled={saving} size="sm" className="flex-1">
+                        {saving ? 'Saving...' : 'Save as my templates'}
+                      </Button>
+                      <Button onClick={reset} variant="ghost" size="sm">
+                        Cancel
+                      </Button>
+                    </div>
+                  </div>
+                ) : (
+                  <Button onClick={handleParse} disabled={loadingParse || !pasteRaw.trim()} size="sm">
+                    {loadingParse ? <Loader2 size={13} className="animate-spin" /> : <CheckCircle size={13} />}
+                    Parse Claude's response
+                  </Button>
+                )}
+              </>
+            )}
+          </CardContent>
+        </>
+      )}
+    </Card>
+  );
 }
 
 export default function StaticAds() {
@@ -149,6 +316,13 @@ export default function StaticAds() {
       <p className="text-muted-foreground mb-8">
         Generate production-ready static ads using Nano Banana 2.
       </p>
+
+      <AiTemplateAssist
+        onSaved={() => {
+          setSelected(new Set());
+          fetchTemplates().then(setTemplates).catch(console.error);
+        }}
+      />
 
       <Card className="mb-6">
         <CardHeader>

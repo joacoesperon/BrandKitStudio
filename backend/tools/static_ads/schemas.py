@@ -51,3 +51,16 @@ class OutputFolder(BaseModel):
     template_number: int
     template_name: str
     images: list[str]
+
+
+class BuildStaticPromptRequest(BaseModel):
+    num_templates: int = 10
+    context: str = ""
+
+
+class ParseStaticPromptsRequest(BaseModel):
+    raw: str
+
+
+class SavePromptsRequest(BaseModel):
+    prompts: list[PromptInfo]

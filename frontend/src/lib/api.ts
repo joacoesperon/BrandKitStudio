@@ -26,6 +26,41 @@ export async function fetchOutputs() {
   return res.json();
 }
 
+export async function buildStaticPrompt(data: { num_templates?: number; context?: string }) {
+  const res = await fetch(`${BASE}/api/tools/static_ads/build-prompt`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(data),
+  });
+  return res.json();
+}
+
+export async function parseStaticPrompts(raw: string) {
+  const res = await fetch(`${BASE}/api/tools/static_ads/parse-prompts`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ raw }),
+  });
+  if (!res.ok) {
+    const err = await res.json();
+    throw new Error(err.detail ?? 'Parse error');
+  }
+  return res.json();
+}
+
+export async function saveStaticPrompts(prompts: unknown[]) {
+  const res = await fetch(`${BASE}/api/tools/static_ads/prompts`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ prompts }),
+  });
+  if (!res.ok) {
+    const err = await res.json();
+    throw new Error(err.detail ?? 'Save error');
+  }
+  return res.json();
+}
+
 export async function startGeneration(opts: {
   templates?: number[];
   resolution?: string;

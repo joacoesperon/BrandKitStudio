@@ -4,15 +4,18 @@ import uuid
 from datetime import datetime
 from pathlib import Path
 
-from fastapi import APIRouter, Depends, WebSocket, WebSocketDisconnect
+from fastapi import APIRouter, Depends, HTTPException, WebSocket, WebSocketDisconnect
 
 from backend.config import BRAND_DIR, OUTPUTS_DIR
 from backend.core.demo_guard import require_live_mode
 from backend.tools.static_ads.schemas import (
+    BuildStaticPromptRequest,
     GenerateRequest,
     GenerateJobStatus,
     OutputFolder,
+    ParseStaticPromptsRequest,
     PromptInfo,
+    SavePromptsRequest,
     TemplateInfo,
     TemplateResult,
 )
@@ -69,6 +72,127 @@ async def list_prompts():
         return []
     data = json.loads(prompts_file.read_text(encoding="utf-8"))
     return [PromptInfo(**p) for p in data.get("prompts", [])]
+
+
+_TEMPLATE_ARCHETYPES = [
+    "headline (a single bold text-driven claim)",
+    "offer-promotion (leads with the deal/offer)",
+    "features-benefits (a short list of concrete benefits)",
+    "bullet-points (scannable list format)",
+    "testimonial (a customer quote, UGC-style)",
+    "social-proof (stats, ratings, review cards)",
+    "us-vs-them (a before/after or comparison split)",
+    "benefit-checklist (checkmarked list answering objections)",
+    "how-it-works (numbered steps)",
+    "bold-statement (pure typography, one striking line)",
+]
+
+
+@router.post("/build-prompt")
+async def build_static_prompt(body: BuildStaticPromptRequest):
+    """Build a prompt for Claude to write a batch of image-generation ad prompts for this brand."""
+    dna_file = BRAND_DIR / "brand-dna.md"
+    brand_context = dna_file.read_text(encoding="utf-8") if dna_file.exists() else ""
+
+    n = max(1, min(body.num_templates, 20))
+    extra_context = f"\nAdditional context: {body.context}" if body.context else ""
+    archetypes = "\n".join(f"- {a}" for a in _TEMPLATE_ARCHETYPES)
+
+    prompt = f"""You are an art director writing image-generation prompts for static Facebook/Instagram ads, for the fal.ai nano-banana model.
+
+BRAND CONTEXT (voice, visual system, products, pricing):
+{brand_context}{extra_context}
+
+Your task: write {n} complete, ready-to-run image-generation prompts for this brand, each a genuinely different ad format. Pull from (but aren't limited to) these archetypes — pick a varied mix, don't reuse the same one twice:
+{archetypes}
+
+Each prompt must be a SINGLE self-contained paragraph that fully specifies:
+1. The brand's visual style (colors, fonts, mood — from the brand context above; repeat it at the start of every prompt, the model has no memory between images)
+2. The exact layout/composition (what's on top, what's in the middle, what's at the bottom)
+3. Any on-image text, written out VERBATIM in quotes — never "a headline about X", always the actual words
+4. The aspect ratio to use
+
+BAD prompt (do not write like this): "A clean checklist ad in the brand colors, minimalist, Apple-style. Mood: confidence." — no scene, no verbatim text, no layout. The model would have to guess everything.
+
+GOOD prompt (write like this): "[brand visual style]. Create: a checklist ad on a [color] background. Top third: bold headline reading '[exact headline text]'. Below it, four lines with checkmark icons: '[exact line 1]', '[exact line 2]', '[exact line 3]', '[exact line 4]'. Bottom: a product shot centered. [aspect ratio] aspect ratio."
+
+OUTPUT FORMAT — Return ONLY a valid JSON array with this exact structure (no markdown, no explanation):
+[
+  {{
+    "template_number": 1,
+    "template_name": "short-kebab-case-name",
+    "prompt": "the complete self-contained image-generation prompt described above",
+    "aspect_ratio": "4:5",
+    "needs_product_images": false,
+    "notes": "one short sentence on what this template tests or is for"
+  }}
+]
+
+Rules:
+- template_number must be sequential starting at 1
+- aspect_ratio must be one of: "1:1", "4:5", "9:16"
+- needs_product_images is true only if the prompt explicitly composites a real product photo (rare — most prompts should describe everything the model needs to generate, so this should usually be false)
+- Generate exactly {n} templates, each visually and structurally different from the others"""
+
+    return {"prompt": prompt, "char_count": len(prompt)}
+
+
+@router.post("/parse-prompts")
+async def parse_static_prompts(body: ParseStaticPromptsRequest):
+    """Validate and parse the ad-prompt JSON pasted from Claude."""
+    raw = body.raw.strip()
+    if raw.startswith("```"):
+        lines = raw.splitlines()
+        raw = "\n".join(lines[1:-1] if lines[-1] == "```" else lines[1:])
+
+    try:
+        data = json.loads(raw)
+    except json.JSONDecodeError as e:
+        raise HTTPException(status_code=422, detail=f"Invalid JSON: {e}")
+
+    if not isinstance(data, list):
+        raise HTTPException(status_code=422, detail="Expected a JSON array of prompts")
+
+    required = {"template_name", "prompt"}
+    parsed: list[PromptInfo] = []
+    for i, item in enumerate(data):
+        missing = required - set(item.keys())
+        if missing:
+            raise HTTPException(
+                status_code=422,
+                detail=f"Prompt at index {i} missing fields: {', '.join(missing)}"
+            )
+        parsed.append(PromptInfo(
+            template_number=item.get("template_number", i + 1),
+            template_name=item["template_name"],
+            prompt=item["prompt"],
+            aspect_ratio=item.get("aspect_ratio", "1:1"),
+            needs_product_images=item.get("needs_product_images", False),
+            notes=item.get("notes", ""),
+        ))
+
+    return {"prompts": parsed, "count": len(parsed)}
+
+
+@router.post("/prompts", response_model=list[PromptInfo])
+async def save_prompts(body: SavePromptsRequest):
+    """Replace static-ads-prompts.json with a new set of templates (e.g. after an AI-assisted rewrite for a new brand)."""
+    prompts_file = BRAND_DIR / "data" / "static-ads-prompts.json"
+    prompts_file.parent.mkdir(parents=True, exist_ok=True)
+
+    brand_name = ""
+    dna_file = BRAND_DIR / "data" / "brand-dna.json"
+    if dna_file.exists():
+        brand_name = json.loads(dna_file.read_text(encoding="utf-8")).get("overview", {}).get("name", "")
+
+    payload = {
+        "brand": brand_name,
+        "product": "",
+        "generated_at": datetime.utcnow().isoformat() + "Z",
+        "prompts": [p.model_dump() for p in body.prompts],
+    }
+    prompts_file.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    return body.prompts
 
 
 @router.post("/generate", dependencies=[Depends(require_live_mode)])
