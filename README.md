@@ -4,6 +4,8 @@ An AI-powered content generation studio for brands: static ads, carousels, reels
 
 **[Live demo](#)** — runs in demo mode (see below): browse the UI and every tool, but content generation is disabled so visitors can't spend the deployed API keys. Clone the repo and add your own keys to generate for real.
 
+**Built for and used in production** to run the content pipeline of [**Jess Trading**](https://www.instagram.com/jesstradingbots/) — see [`case-study/jess-trading/`](case-study/jess-trading/) for the real prompt library behind that account.
+
 ## What it does
 
 - **Brand** — a single brand identity (voice, visuals, products, mascot, audience avatars) stored as plain files under `brand/`, consumed by every other tool. Swap the brand by editing this folder — no code changes needed.
@@ -36,6 +38,12 @@ Set `DEMO_MODE=true` to disable every endpoint that spends API credits or writes
 
 - **Backend** — any host that runs a long-lived Python process (it holds a background scheduler and WebSocket connections, so serverless doesn't fit). Set `FAL_KEY`, `ANTHROPIC_API_KEY`, `ALLOWED_ORIGINS` (your frontend's URL), and `DEMO_MODE=true` for a public deploy.
 - **Frontend** — any static host. Set `VITE_API_URL` to the backend's URL.
+
+## Case study
+
+The app you're looking at is genericized — it ships with a fictional example brand (`brand/`) so anyone can clone it and point it at their own. But it wasn't built as an exercise: it was built for and used to run [Jess Trading](https://www.instagram.com/jesstradingbots/)'s content, end to end — the static ads, the reels, the weekly organic posts.
+
+[`case-study/jess-trading/`](case-study/jess-trading/) has the real, unmodified prompt library from that brand: the full Director and Scout agent prompts, and all 46 static-ad image prompts developed for it. It's the fuller, sharper version of what the generic `brand/` example only sketches out.
 
 ## Tech stack
 

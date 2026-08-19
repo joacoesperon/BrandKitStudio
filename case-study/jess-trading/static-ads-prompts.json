@@ -1,0 +1,375 @@
+{
+  "brand": "Jess Trading",
+  "product": "Jess Trading Bot — Range Breakout Bot for MetaTrader 5 (XAUUSD + EURUSD, GBPUSD, USDJPY, EURJPY)",
+  "generated_at": "2026-04-10T12:00:00Z",
+  "prompts": [
+    {
+      "template_number": 1,
+      "template_name": "headline",
+      "prompt": "Premium fintech aesthetic on Carbon Black radial gradient background (#101010 center fading to #010101). Bold Inter-style sans-serif typography in white for headlines, Light Gray #D7D7D7 for secondary text, Neon Green #A5F28C for profit numbers and key highlights, Electric Blue #2979FF exclusively for CTA buttons. Minimalist composition with generous negative space, Apple keynote-inspired lighting. Candlestick chart and algorithmic trading motifs. Mood: sophisticated, trustworthy, futuristic. No hype, no clutter. Create: a static ad with a Carbon Black radial gradient background (#101010 center to #010101 edges). Top third: large bold white sans-serif headline reading \"Your Bot Trades Gold While You Sleep\". Below in smaller Light Gray #D7D7D7 text: \"Automated XAUUSD trading — 24/7 execution, zero emotions, proven strategy.\". Bottom half: a sleek laptop screen angled slightly, displaying a candlestick chart with green (#A5F28C) candles trending upward and a visible profit line. Soft moody lighting from the screen glow. Jess Trading logo bottom right in white. Clean, authoritative, premium fintech. 4:5 aspect ratio.",
+      "aspect_ratio": "4:5",
+      "needs_product_images": false,
+      "notes": "Core headline test. Tests text rendering quality."
+    },
+    {
+      "template_number": 2,
+      "template_name": "offer-promotion",
+      "prompt": "Premium fintech aesthetic on Carbon Black radial gradient background (#101010 center fading to #010101). Bold Inter-style sans-serif typography in white for headlines, Light Gray #D7D7D7 for secondary text, Neon Green #A5F28C for profit numbers and key highlights, Electric Blue #2979FF exclusively for CTA buttons. Minimalist composition with generous negative space, Apple keynote-inspired lighting. Candlestick chart and algorithmic trading motifs. Mood: sophisticated, trustworthy, futuristic. No hype, no clutter. Create: a promotional ad with a split background. Top 60% is Carbon Black (#101010) and bottom 40% is dark charcoal (#1A1A1A) with a subtle Neon Green (#A5F28C) gradient line dividing them. Center where colors meet: a minimalist illustration of a trading bot icon — a small robot head merged with a candlestick chart, glowing in Neon Green. Upper area: large white bold sans-serif reading \"LIFETIME ACCESS — $147\". Directly below in Neon Green: \"Launch price — going up to $197 on July 1\". Below that: \"One-time payment. No subscription. Runs 24/7.\" in Light Gray #D7D7D7. Lower section: small Light Gray text \"Step-by-step guide + setup video + private Telegram\". Electric Blue #2979FF CTA button reading \"GET LIFETIME ACCESS\" bottom center. Jess Trading logo bottom right in white. 9:16 aspect ratio.",
+      "aspect_ratio": "9:16",
+      "needs_product_images": false,
+      "notes": "Core offer ad with price-increase urgency ($147 to $197 on July 1)."
+    },
+    {
+      "template_number": 3,
+      "template_name": "testimonial",
+      "prompt": "Premium fintech aesthetic on Carbon Black radial gradient background (#101010 center fading to #010101). Bold Inter-style sans-serif typography in white for headlines, Light Gray #D7D7D7 for secondary text, Neon Green #A5F28C for profit numbers and key highlights, Electric Blue #2979FF exclusively for CTA buttons. Minimalist composition with generous negative space, Apple keynote-inspired lighting. Candlestick chart and algorithmic trading motifs. Mood: sophisticated, trustworthy, futuristic. No hype, no clutter. Create: a testimonial ad with a dark moody background. Upper portion: a blurred candlestick chart on a dark screen with green candles, slightly out of focus creating ambient glow. Overlaid: large bold white sans-serif \"I stopped trading on emotion\". Below: \"I used to override my own rules every time the market moved. I set up the Jess Trading bot on MT5 in about 10 minutes and now it follows the breakout plan for me — no second-guessing, no revenge trades. — Marcus R., Retail Trader.\" Five filled Neon Green (#A5F28C) stars. Jess Trading logo bottom right in white. Cinematic, dark, premium. 9:16 aspect ratio.",
+      "aspect_ratio": "9:16",
+      "needs_product_images": false,
+      "notes": "Testimonial focused on discipline/automation, not profit claims. Swap quote for a real review once available."
+    },
+    {
+      "template_number": 4,
+      "template_name": "features-benefits",
+      "prompt": "Premium fintech aesthetic on Carbon Black radial gradient background (#101010 center fading to #010101). Bold Inter-style sans-serif typography in white for headlines, Light Gray #D7D7D7 for secondary text, Neon Green #A5F28C for profit numbers and key highlights, Electric Blue #2979FF exclusively for CTA buttons. Minimalist composition with generous negative space, Apple keynote-inspired lighting. Candlestick chart and algorithmic trading motifs. Mood: sophisticated, trustworthy, futuristic. No hype, no clutter. Create: an educational diagram-style ad on Carbon Black (#101010) background. Top: bold Neon Green (#A5F28C) text \"What Makes Jess Trading Different\". Center: a minimalist glowing wireframe illustration of connected nodes representing an algorithm — lines and dots in Neon Green on dark background, like a neural network or decision tree. Four callout boxes with thin connecting lines in Light Gray, each containing white text: \"Runs 24/7 — never misses a trade\", \"100% disciplined execution — zero emotions\", \"Proven gold (XAUUSD) strategy — backtested\", \"No coding required — plug and play\". Each callout has a small Neon Green circle icon. Jess Trading logo bottom right in white. Premium fintech diagram aesthetic. 4:5 aspect ratio.",
+      "aspect_ratio": "4:5",
+      "needs_product_images": false,
+      "notes": "Educational layout highlighting 4 core differentiators."
+    },
+    {
+      "template_number": 5,
+      "template_name": "bullet-points",
+      "prompt": "Premium fintech aesthetic on Carbon Black radial gradient background (#101010 center fading to #010101). Bold Inter-style sans-serif typography in white for headlines, Light Gray #D7D7D7 for secondary text, Neon Green #A5F28C for profit numbers and key highlights, Electric Blue #2979FF exclusively for CTA buttons. Minimalist composition with generous negative space, Apple keynote-inspired lighting. Candlestick chart and algorithmic trading motifs. Mood: sophisticated, trustworthy, futuristic. No hype, no clutter. Create: a benefit-list ad, split composition on Carbon Black (#101010) background. Left 40%: a sleek dark laptop showing a trading chart with green profit candles, moody screen glow lighting, shot from a slight angle. Right 60%: vertical stack of five benefit lines with filled Neon Green (#A5F28C) circles: \"Trades gold (XAUUSD) 24/7\", \"No coding knowledge needed\", \"Proven backtested strategy\", \"One-time payment, lifetime access\", \"Eliminates emotional trading\". Clean white sans-serif text, generous spacing. Jess Trading logo bottom right in white. 4:5 aspect ratio.",
+      "aspect_ratio": "4:5",
+      "needs_product_images": false,
+      "notes": "Split layout — visual left, benefits right."
+    },
+    {
+      "template_number": 6,
+      "template_name": "social-proof",
+      "prompt": "Premium fintech aesthetic on Carbon Black radial gradient background (#101010 center fading to #010101). Bold Inter-style sans-serif typography in white for headlines, Light Gray #D7D7D7 for secondary text, Neon Green #A5F28C for profit numbers and key highlights, Electric Blue #2979FF exclusively for CTA buttons. Minimalist composition with generous negative space, Apple keynote-inspired lighting. Candlestick chart and algorithmic trading motifs. Mood: sophisticated, trustworthy, futuristic. No hype, no clutter. Create: a social proof ad on Carbon Black (#101010) radial gradient background. Top: \"Built for traders who want a system, not stress\" in bold white sans-serif. Five filled Neon Green (#A5F28C) stars (no numeric rating). Center: a subtle abstract visualization of algorithmic trading — thin Neon Green lines forming a rising chart pattern. Below: a dark frosted card (#1A1A1A) with rounded corners, five Neon Green stars, \"Simple to set up\", \"The setup was genuinely simple and the strategy is transparent — I can see exactly what the bot does and why. — David T.\" in Light Gray. Below card: feature badges in Light Gray — \"Lifetime Access\" | \"Backtested Strategy\" | \"24/7 Automation\". Jess Trading logo bottom right in white. 4:5 aspect ratio.",
+      "aspect_ratio": "4:5",
+      "needs_product_images": false,
+      "notes": "Trust stack — no fabricated rating count. Swap quote for a real review when available."
+    },
+    {
+      "template_number": 7,
+      "template_name": "us-vs-them",
+      "prompt": "Premium fintech aesthetic on Carbon Black radial gradient background (#101010 center fading to #010101). Bold Inter-style sans-serif typography in white for headlines, Light Gray #D7D7D7 for secondary text, Neon Green #A5F28C for profit numbers and key highlights, Electric Blue #2979FF exclusively for CTA buttons. Minimalist composition with generous negative space, Apple keynote-inspired lighting. Candlestick chart and algorithmic trading motifs. Mood: sophisticated, trustworthy, futuristic. No hype, no clutter. Create: a side-by-side ad divided vertically. Left half: muted dark gray-blue (#1a1a2e) background. Right half: Carbon Black (#101010) with subtle Neon Green (#A5F28C) border glow. Center top: white circle with \"VS\". Left header: \"Manual Trading\" in gray text + icon of a stressed person at a screen + list with red X marks: \"Emotional decisions\", \"Can't watch markets 24/7\", \"Inconsistent discipline\", \"Breaks its own rules\", \"Burnout and stress\". Right header: \"Jess Trading Bot\" in Neon Green + icon of a robot/algorithm + list with green checkmarks: \"100% rule-based execution\", \"Runs 24/7 nonstop\", \"Zero emotional interference\", \"Follows the plan every single time\", \"Set it and forget it\". Jess Trading logo bottom right in white. 4:5 aspect ratio.",
+      "aspect_ratio": "4:5",
+      "needs_product_images": false,
+      "notes": "Manual vs automated comparison. Replaced false 'millisecond' claim with 'follows the plan every time'."
+    },
+    {
+      "template_number": 8,
+      "template_name": "before-after-ugc",
+      "prompt": "This should look like a real person's post, NOT an ad. Create: TikTok-style before-and-after split screen. LEFT: grainy iPhone screenshot of a person looking stressed, glued to a phone full of charts late at night in dim lighting, messy desk with coffee cups. White handwritten text: \"Me, trading manually\". RIGHT: same person relaxed on a couch or at a cafe in bright natural light, phone face-down on the table, calm. White text: \"Me, since the bot runs it\". Top center: \"Same strategy. I just stopped babysitting it.\" in white. Should look stitched in CapCut. 9:16 aspect ratio.",
+      "aspect_ratio": "9:16",
+      "needs_product_images": false,
+      "notes": "UGC native feel. Contrast is behavior/lifestyle, not P&L. No brand modifier."
+    },
+    {
+      "template_number": 9,
+      "template_name": "negative-marketing",
+      "prompt": "Premium fintech aesthetic on Carbon Black radial gradient background (#101010 center fading to #010101). Bold Inter-style sans-serif typography in white for headlines, Light Gray #D7D7D7 for secondary text, Neon Green #A5F28C for profit numbers and key highlights, Electric Blue #2979FF exclusively for CTA buttons. Minimalist composition with generous negative space, Apple keynote-inspired lighting. Candlestick chart and algorithmic trading motifs. Mood: sophisticated, trustworthy, futuristic. No hype, no clutter. Create: Background is a dark moody close-up of a candlestick chart with green candles, slightly blurred. Center: white rounded-rectangle review card. Gray user icon, \"Sarah K.\", one gold star + four gray, bold text: \"Ruined my trading routine — I don't sit and stare at charts anymore. The bot follows the plan and I just check it once a day. Worst thing that happened to my screen time.\". Below the review text: \"Was this review helpful? 👍\". Bottom: bold white sans-serif \"THE REVIEWS ARE IN.\". Jess Trading logo bottom right in white. 4:5 aspect ratio.",
+      "aspect_ratio": "4:5",
+      "needs_product_images": false,
+      "notes": "Bait-and-switch review — sounds negative, is positive. No fake verified badge or vote count."
+    },
+    {
+      "template_number": 10,
+      "template_name": "press-editorial",
+      "prompt": "Premium fintech aesthetic on Carbon Black radial gradient background (#101010 center fading to #010101). Bold Inter-style sans-serif typography in white for headlines, Light Gray #D7D7D7 for secondary text, Neon Green #A5F28C for profit numbers and key highlights, Electric Blue #2979FF exclusively for CTA buttons. Minimalist composition with generous negative space, Apple keynote-inspired lighting. Candlestick chart and algorithmic trading motifs. Mood: sophisticated, trustworthy, futuristic. No hype, no clutter. Create: a press ad on Carbon Black (#101010) background with subtle texture. Top: \"As Featured In\" in small Neon Green (#A5F28C) uppercase wide-tracked text. Below: five grayscale financial publication logos (generic finance publication wordmarks styled like Bloomberg, Forbes, TechCrunch, Business Insider, CNBC — do NOT use real logos). Center: italic serif pull-quote in white: \"'Jess Trading is bringing institutional-grade algorithms to everyday traders — and it's working.'\" with Light Gray attribution \"— Finance & Tech Weekly\". Lower third: a minimalist dark illustration of a rising chart with Neon Green accent. Jess Trading logo bottom left in white. Generous negative space. Premium finance editorial energy. 4:5 aspect ratio.",
+      "aspect_ratio": "4:5",
+      "needs_product_images": false,
+      "notes": "DO NOT USE until verified press exists — implies media endorsement you don't have (Meta/legal risk). Kept for reference only."
+    },
+    {
+      "template_number": 11,
+      "template_name": "pull-quote-review",
+      "prompt": "Premium fintech aesthetic on Carbon Black radial gradient background (#101010 center fading to #010101). Bold Inter-style sans-serif typography in white for headlines, Light Gray #D7D7D7 for secondary text, Neon Green #A5F28C for profit numbers and key highlights, Electric Blue #2979FF exclusively for CTA buttons. Minimalist composition with generous negative space, Apple keynote-inspired lighting. Candlestick chart and algorithmic trading motifs. Mood: sophisticated, trustworthy, futuristic. No hype, no clutter. Create: a review-driven ad with a solid dark background — Carbon Black (#101010) with a very subtle Neon Green tint. Top half: large bold italic serif text in white with curly quotation marks reading \"I finally follow my own strategy\". Directly below: five large filled Neon Green (#A5F28C) star icons in a horizontal row. Bottom left, overlapping the background: a dark (#1A1A1A) rounded-corner review card with subtle shadow, containing a small gray circular avatar icon, beside it \"James P.\" in bold white sans-serif with a small flag. Below: the review body in medium-weight Light Gray sans-serif: \"I knew the breakout strategy but could never follow it consistently — emotions always got in the way. Set up the bot on MT5 in under 10 minutes and now it executes the plan automatically. The discipline is the part I could never...\" with \"Read more\" in Neon Green. Below: \"Was this review helpful? 👍\" in small gray text. Bottom right corner: Jess Trading logo in white. 4:5 aspect ratio.",
+      "aspect_ratio": "4:5",
+      "needs_product_images": false,
+      "notes": "Open-loop 'Read more' curiosity. No verified badge or vote count."
+    },
+    {
+      "template_number": 12,
+      "template_name": "lifestyle-stats",
+      "prompt": "Premium fintech aesthetic on Carbon Black radial gradient background (#101010 center fading to #010101). Bold Inter-style sans-serif typography in white for headlines, Light Gray #D7D7D7 for secondary text, Neon Green #A5F28C for profit numbers and key highlights, Electric Blue #2979FF exclusively for CTA buttons. Minimalist composition with generous negative space, Apple keynote-inspired lighting. Candlestick chart and algorithmic trading motifs. Mood: sophisticated, trustworthy, futuristic. No hype, no clutter. Create: a static ad with a lifestyle photo of a young man working from a laptop at a clean modern desk near a window with warm natural daylight, relaxed and confident posture, occupying the left two-thirds of the frame. The laptop screen shows a subtle green trading chart. Jess Trading logo top center in bold white. Below logo: large bold white sans-serif text reading \"IT TRADES WHILE YOU SLEEP\". Bottom right foreground: three dark semi-transparent stat cards with rounded corners, slightly overlapping, each showing a key fact in Neon Green (#A5F28C): \"24/7 Automated\", \"Gold + 4 forex pairs\", \"$147 One-Time\". Shot on 50mm f/2.0, aspirational but grounded. 1:1 aspect ratio.",
+      "aspect_ratio": "1:1",
+      "needs_product_images": false,
+      "notes": "Lifestyle + facts. 'Trades' not 'profits'. Mentions multi-pair."
+    },
+    {
+      "template_number": 13,
+      "template_name": "stat-surround-radial",
+      "prompt": "Premium fintech aesthetic on Carbon Black radial gradient background (#101010 center fading to #010101). Bold Inter-style sans-serif typography in white for headlines, Light Gray #D7D7D7 for secondary text, Neon Green #A5F28C for profit numbers and key highlights, Electric Blue #2979FF exclusively for CTA buttons. Minimalist composition with generous negative space, Apple keynote-inspired lighting. Candlestick chart and algorithmic trading motifs. Mood: sophisticated, trustworthy, futuristic. No hype, no clutter. Create: a static ad on Carbon Black (#101010) to dark charcoal gradient background. Top: large bold white sans-serif headline reading \"Your trading bot, working while you rest.\". Center: a glowing minimalist icon of a trading bot — abstract robot head merged with a candlestick chart, rendered in Neon Green (#A5F28C) wireframe style. Flanking the icon: four stat callouts with subtle curved lines pointing toward the center. Left top: \"24/7\" oversized bold Neon Green with \"AUTOMATED\" small white below. Left bottom: \"0\" with \"EMOTIONS\" below. Right top: \"5\" with \"PAIRS SUPPORTED\" below. Right bottom: \"$147\" with \"LIFETIME ACCESS\" below. Arrows are subtle thin Light Gray lines. Clean, informational, premium fintech. 1:1 aspect ratio.",
+      "aspect_ratio": "1:1",
+      "needs_product_images": false,
+      "notes": "Central icon with orbiting facts. Replaced false speed claim with real multi-pair fact."
+    },
+    {
+      "template_number": 14,
+      "template_name": "bundle-showcase",
+      "prompt": "Premium fintech aesthetic on Carbon Black radial gradient background (#101010 center fading to #010101). Bold Inter-style sans-serif typography in white for headlines, Light Gray #D7D7D7 for secondary text, Neon Green #A5F28C for profit numbers and key highlights, Electric Blue #2979FF exclusively for CTA buttons. Minimalist composition with generous negative space, Apple keynote-inspired lighting. Candlestick chart and algorithmic trading motifs. Mood: sophisticated, trustworthy, futuristic. No hype, no clutter. Create: a static ad on Carbon Black (#101010) background with subtle radial gradient. Top: oversized bold white all-caps sans-serif headline reading \"EVERYTHING YOU NEED TO START\". Below headline: a horizontal Neon Green (#A5F28C) banner bar divided into four equal segments separated by thin vertical lines, each with a white label: \"Trading Bot (.ex5)\", \"Setup Video\", \"Step-by-Step Guide\", \"Telegram Community\". Center-to-bottom: a clean arrangement of four dark (#1A1A1A) rounded cards with subtle glow, each representing one deliverable — a bot file icon, a play button icon, a document icon, and a chat bubble icon — all in Neon Green wireframe style. Bottom: Electric Blue #2979FF CTA button reading \"GET LIFETIME ACCESS — $147\". Jess Trading logo bottom left. 1:1 aspect ratio.",
+      "aspect_ratio": "1:1",
+      "needs_product_images": false,
+      "notes": "Shows the real package — bot + video + guide + Telegram."
+    },
+    {
+      "template_number": 15,
+      "template_name": "social-comment",
+      "prompt": "Premium fintech aesthetic on Carbon Black radial gradient background (#101010 center fading to #010101). Bold Inter-style sans-serif typography in white for headlines, Light Gray #D7D7D7 for secondary text, Neon Green #A5F28C for profit numbers and key highlights, Electric Blue #2979FF exclusively for CTA buttons. Minimalist composition with generous negative space, Apple keynote-inspired lighting. Candlestick chart and algorithmic trading motifs. Mood: sophisticated, trustworthy, futuristic. No hype, no clutter. Create: a static ad on a clean Carbon Black (#101010) background. Top: oversized bold white sans-serif headline reading \"I STOPPED MANUAL TRADING AND..\" with an upward chart emoji at the end. Center: a social media comment card with dark (#1A1A1A) rounded-rectangle background containing: a small circular profile avatar (top left), bold white name \"Ryan Mitchell\", and a review in Light Gray sans-serif: \"Honestly I was skeptical — another trading bot? But I knew the breakout strategy and just couldn't follow it myself. Set it up on MT5 in about 10 minutes and now it runs the plan for me. I don't sit and stare at charts anymore.\". Small gray timestamp \"3d\" below. Bottom center: Jess Trading logo in white with \"Automated breakout trading.\" tagline in Light Gray below. Looks like a screenshotted comment. 1:1 aspect ratio.",
+      "aspect_ratio": "1:1",
+      "needs_product_images": false,
+      "notes": "Screenshotted-comment feel. Discipline angle, no profit claim."
+    },
+    {
+      "template_number": 16,
+      "template_name": "curiosity-hook-quote",
+      "prompt": "Premium fintech aesthetic on Carbon Black radial gradient background (#101010 center fading to #010101). Bold Inter-style sans-serif typography in white for headlines, Light Gray #D7D7D7 for secondary text, Neon Green #A5F28C for profit numbers and key highlights, Electric Blue #2979FF exclusively for CTA buttons. Minimalist composition with generous negative space, Apple keynote-inspired lighting. Candlestick chart and algorithmic trading motifs. Mood: sophisticated, trustworthy, futuristic. No hype, no clutter. Create: a static ad on Carbon Black (#101010) background. Top center: large Neon Green (#A5F28C) opening quotation marks. Below: mixed-weight headline in white — first line italic serif \"I've been\", next two lines enormous heavy bold all-caps \"LOSING MONEY / EVERY SINGLE DAY\", followed by a smaller sentence-case line in Light Gray \"...on sleep, because the bot trades the breakout while I rest — Jess Trading\". Closing quotation marks and \"- Mike R.\" in Light Gray. Bottom left: a subtle dark card with a small green chart icon. Bottom right: five Neon Green stars with bold text \"Automated. Backtested.\". Bottom edge: small Light Gray disclaimer \"Trading involves risk. Past performance does not guarantee future results.\" 1:1 aspect ratio.",
+      "aspect_ratio": "1:1",
+      "needs_product_images": false,
+      "notes": "Bait-and-switch double-take. No fabricated review count. Keeps risk disclaimer."
+    },
+    {
+      "template_number": 17,
+      "template_name": "verified-review-card",
+      "prompt": "Premium fintech aesthetic on Carbon Black radial gradient background (#101010 center fading to #010101). Bold Inter-style sans-serif typography in white for headlines, Light Gray #D7D7D7 for secondary text, Neon Green #A5F28C for profit numbers and key highlights, Electric Blue #2979FF exclusively for CTA buttons. Minimalist composition with generous negative space, Apple keynote-inspired lighting. Candlestick chart and algorithmic trading motifs. Mood: sophisticated, trustworthy, futuristic. No hype, no clutter. Create: a static ad on Carbon Black (#101010) background with subtle Neon Green tint. Top: large bold white serif pull-quote reading \"I finally stopped fighting my own rules\" in quotation marks. Below: five filled Neon Green (#A5F28C) stars, large. Center-left: a dark (#1A1A1A) rounded-rectangle review card with subtle shadow containing: gray circular avatar icon, bold white name \"James K.\" with a small flag, then 3-4 sentences in Light Gray: \"Kept blowing up entries trading manually — emotions wrecked my discipline. The bot trades the breakout on MT5 on its own. I check my phone once a day now. Wish I found it a year ago.\". At the bottom of the card: \"Read more\" link in Neon Green and \"Was this review helpful? 👍\" in gray. Right side: Jess Trading logo in white, small. 1:1 aspect ratio.",
+      "aspect_ratio": "1:1",
+      "needs_product_images": false,
+      "notes": "Review-platform UI feel. No verified badge or vote count."
+    },
+    {
+      "template_number": 18,
+      "template_name": "stat-callout-lifestyle",
+      "prompt": "Premium fintech aesthetic on Carbon Black radial gradient background (#101010 center fading to #010101). Bold Inter-style sans-serif typography in white for headlines, Light Gray #D7D7D7 for secondary text, Neon Green #A5F28C for profit numbers and key highlights, Electric Blue #2979FF exclusively for CTA buttons. Minimalist composition with generous negative space, Apple keynote-inspired lighting. Candlestick chart and algorithmic trading motifs. Mood: sophisticated, trustworthy, futuristic. No hype, no clutter. Create: a static ad on Carbon Black (#101010) background. Top: bold Neon Green (#A5F28C) filled banner bar spanning full width, white all-caps sans-serif reading \"SET IT UP ONCE. IT TRADES 24/7.\". Center: a lifestyle photo of a person's hands holding a phone showing a green trading chart, at a clean modern desk, warm ambient light. Four stat callouts with subtle curved Neon Green lines pointing toward the phone: \"24/7 / AUTOMATED\", \"0 / EMOTIONS\", \"$147 / ONE-TIME\", \"100% / RULE-BASED\". Stats in bold white, labels all-caps Light Gray. Premium, scannable. 1:1 aspect ratio.",
+      "aspect_ratio": "1:1",
+      "needs_product_images": false,
+      "notes": "Lifestyle + facts. 'Trades' not 'profits'. No fake stars."
+    },
+    {
+      "template_number": 19,
+      "template_name": "highlighted-testimonial",
+      "prompt": "Premium fintech aesthetic on Carbon Black radial gradient background (#101010 center fading to #010101). Bold Inter-style sans-serif typography in white for headlines, Light Gray #D7D7D7 for secondary text, Neon Green #A5F28C for profit numbers and key highlights, Electric Blue #2979FF exclusively for CTA buttons. Minimalist composition with generous negative space, Apple keynote-inspired lighting. Candlestick chart and algorithmic trading motifs. Mood: sophisticated, trustworthy, futuristic. No hype, no clutter. Create: a static ad on Carbon Black (#101010) background. Top left: circular profile photo of a smiling man, mid-30s, casual shirt. To the right: bold white name \"Carlos M.\". Below: a long-form customer quote in large regular-weight Light Gray (#D7D7D7) sans-serif spanning most of the frame: \"I spent two years on technical analysis — courses, hundreds of videos — and still couldn't follow my own plan. I set up the Jess Trading bot on MetaTrader 5 in under 10 minutes. It trades the breakout automatically, no emotions, no second-guessing. I just check my phone once a day.\". Key phrases highlighted with Neon Green (#A5F28C) rectangular fills: \"couldn't follow my own plan\" and \"no emotions, no second-guessing\". Bottom right: Jess Trading logo in white. Bottom left: a small dark badge reading \"Lifetime Access | $147\" in Light Gray with Neon Green border. 1:1 aspect ratio.",
+      "aspect_ratio": "1:1",
+      "needs_product_images": false,
+      "notes": "Highlighted phrases direct the eye. No verified badge or P&L claim."
+    },
+    {
+      "template_number": 20,
+      "template_name": "advertorial-editorial",
+      "prompt": "Do NOT use polished ad layouts. This should look like organic editorial content. Create: a full-bleed moody photo of a person in a dark room lit only by trading screens showing green charts, cinematic blue-green ambient light, shot on 50mm f/1.8, shallow depth of field. Lower 45% of the frame is a text overlay zone: a white rounded-rectangle pill label reading \"TRENDING\" in centered uppercase. Below: very large dominant bold all-caps condensed sans-serif headline filling the width in white with key words in Neon Green (#A5F28C): \"WHY MANUAL TRADERS ARE SWITCHING TO AUTOMATED BREAKOUT SYSTEMS\". Headline at least 35% of frame height. Bottom center: small white text. No product shot, no CTA, no stars. Reads like a finance blog post, not a paid ad. 4:5 aspect ratio.",
+      "aspect_ratio": "4:5",
+      "needs_product_images": false,
+      "notes": "Editorial/content card. Removed 'blowing up' scale claim. No brand modifier."
+    },
+    {
+      "template_number": 21,
+      "template_name": "bold-statement",
+      "prompt": "Premium fintech aesthetic on Carbon Black radial gradient background (#101010 center fading to #010101). Bold Inter-style sans-serif typography in white for headlines, Light Gray #D7D7D7 for secondary text, Neon Green #A5F28C for profit numbers and key highlights, Electric Blue #2979FF exclusively for CTA buttons. Minimalist composition with generous negative space, Apple keynote-inspired lighting. Candlestick chart and algorithmic trading motifs. Mood: sophisticated, trustworthy, futuristic. No hype, no clutter. Create: a static ad on Carbon Black (#101010) radial gradient background. Center: oversized bold white sans-serif headline reading \"While you sleep, your bot is trading gold.\" — text should feel confident, clean, and powerful, not hype or scammy. Subtle ambient glow from behind the text in Neon Green (#A5F28C), very faint, creating depth. Below the headline: a thin horizontal line in Neon Green. Below the line: Jess Trading logo in white with \"The future of trading is automated.\" tagline in Light Gray #D7D7D7. No stats, no reviews, no badges, no images. The typography and the message do all the work. Dark, premium, Apple keynote energy. 1:1 aspect ratio.",
+      "aspect_ratio": "1:1",
+      "needs_product_images": false,
+      "notes": "Pure typography ad. Brand energy only."
+    },
+    {
+      "template_number": 22,
+      "template_name": "results-story",
+      "prompt": "Premium fintech aesthetic on Carbon Black radial gradient background (#101010 center fading to #010101). Bold Inter-style sans-serif typography in white for headlines, Light Gray #D7D7D7 for secondary text, Neon Green #A5F28C for profit numbers and key highlights, Electric Blue #2979FF exclusively for CTA buttons. Minimalist composition with generous negative space, Apple keynote-inspired lighting. Candlestick chart and algorithmic trading motifs. Mood: sophisticated, trustworthy, futuristic. No hype, no clutter. Create: a visualization ad. Full background is a photorealistic overhead shot of a clean modern desk with a laptop showing green trading charts, a coffee, AirPods, and a passport — representing freedom from screen time. Shot at 50mm f/2.8, warm morning lighting. Top third: large bold white sans-serif headline reading \"Imagine your strategy running 24/7 — without you babysitting it\" with \"running 24/7\" in bold Neon Green (#A5F28C). Bottom: semi-transparent dark bar spanning full width with three columns separated by thin vertical lines: \"24/7 TRADING\" | \"GOLD + 4 PAIRS\" | \"$147 LIFETIME\" in white. Very bottom edge: \"NO CODING REQUIRED\" in Neon Green. 1:1 aspect ratio.",
+      "aspect_ratio": "1:1",
+      "needs_product_images": false,
+      "notes": "Aspirational 'imagine' — automation, not guaranteed profit."
+    },
+    {
+      "template_number": 23,
+      "template_name": "manifesto",
+      "prompt": "Premium fintech aesthetic on Carbon Black radial gradient background (#101010 center fading to #010101). Bold Inter-style sans-serif typography in white for headlines, Light Gray #D7D7D7 for secondary text, Neon Green #A5F28C for profit numbers and key highlights, Electric Blue #2979FF exclusively for CTA buttons. Minimalist composition with generous negative space, Apple keynote-inspired lighting. Candlestick chart and algorithmic trading motifs. Mood: sophisticated, trustworthy, futuristic. No hype, no clutter. Create: a copy-dominant manifesto ad on Carbon Black (#101010) background. No background imagery — text is the entire creative. Top: oversized bold white headline reading \"Most traders fail. Here's why.\". Below: left-aligned body copy in smaller regular-weight Light Gray (#D7D7D7), structured as short punchy lines (NOT paragraphs): \"They trade with emotions. / They revenge-trade after a loss. / They move their stop loss 'just this once.' / They check charts at 3am. / They second-guess every entry. / They know the strategy but can't follow it. / The problem was never the strategy. / It was always the execution. / That's why we built a bot that doesn't feel. / It doesn't panic. It doesn't get greedy. / It follows the rules, every single time. / 24 hours a day. / Trading the breakout with zero emotion. / Jess Trading — $147, lifetime access.\". Bottom 15%: Jess Trading logo centered in white with Electric Blue #2979FF CTA text \"Get lifetime access at jesstrading.xyz\". No icons, no badges, no images. The writing IS the ad. 1:1 aspect ratio.",
+      "aspect_ratio": "1:1",
+      "needs_product_images": false,
+      "notes": "Copy-only manifesto — strongest honest ad. Domain corrected to .xyz."
+    },
+    {
+      "template_number": 24,
+      "template_name": "social-comment-visual",
+      "prompt": "Premium fintech aesthetic on Carbon Black radial gradient background (#101010 center fading to #010101). Bold Inter-style sans-serif typography in white for headlines, Light Gray #D7D7D7 for secondary text, Neon Green #A5F28C for profit numbers and key highlights, Electric Blue #2979FF exclusively for CTA buttons. Minimalist composition with generous negative space, Apple keynote-inspired lighting. Candlestick chart and algorithmic trading motifs. Mood: sophisticated, trustworthy, futuristic. No hype, no clutter. Create: a social proof ad. Top 50%: a dark moody shot of a laptop screen displaying a candlestick chart with green profit candles on a clean desk, ambient screen glow, shot at 85mm f/2.8. Bottom 50%: a realistic social media comment card on dark (#1A1A1A) background. Left: small circular profile photo of a man in his 30s, friendly smile. Bold white name \"Alan R.\" above the comment. Comment text in Light Gray: \"Traded forex manually for 2 years and kept breaking my own rules. Switched to the Jess Trading bot for the breakout and now it just runs on MT5 and I check it once a day. Best part — it was a one-time $147, no subscription.\". Below comment: \"4w · Like · Reply\" in dark gray. Bottom right of comment: reaction emojis (thumbs up + fire). Looks like an organic screenshot, not designed. 1:1 aspect ratio.",
+      "aspect_ratio": "1:1",
+      "needs_product_images": false,
+      "notes": "Trading visual + organic comment. Discipline + price angle, no profit claim."
+    },
+    {
+      "template_number": 25,
+      "template_name": "us-vs-them-color-split",
+      "prompt": "Premium fintech aesthetic on Carbon Black radial gradient background (#101010 center fading to #010101). Bold Inter-style sans-serif typography in white for headlines, Light Gray #D7D7D7 for secondary text, Neon Green #A5F28C for profit numbers and key highlights, Electric Blue #2979FF exclusively for CTA buttons. Minimalist composition with generous negative space, Apple keynote-inspired lighting. Candlestick chart and algorithmic trading motifs. Mood: sophisticated, trustworthy, futuristic. No hype, no clutter. Create: a side-by-side comparison ad divided vertically into two equal halves. Left half: muted dark red-tinted (#1a1010) background. Header: \"Manual Trading\" in gray text. Below: illustration of a tired person staring at multiple screens, stressed expression, red chart going down. Below: vertical stack of 4 problems, each with a red circle X: \"Emotional decisions\", \"Limited to market hours\", \"Inconsistent results\", \"Constant screen time\" in gray text. Right half: Carbon Black (#101010) background with subtle Neon Green (#A5F28C) edge glow. Header: \"Jess Trading Bot\" in Neon Green. Below: illustration of a calm person on their phone at a cafe, green chart going up on a laptop behind them. Below: vertical stack of 4 benefits, each with a Neon Green circle checkmark: \"100% disciplined execution\", \"Trades 24/7 nonstop\", \"Backtested strategy\", \"Set it and forget it\" in white text. Center divider: a \"VS\" in white circle. 1:1 aspect ratio.",
+      "aspect_ratio": "1:1",
+      "needs_product_images": false,
+      "notes": "Visual comparison with strong color contrast."
+    },
+    {
+      "template_number": 26,
+      "template_name": "stat-callout-data",
+      "prompt": "Premium fintech aesthetic on Carbon Black radial gradient background (#101010 center fading to #010101). Bold Inter-style sans-serif typography in white for headlines, Light Gray #D7D7D7 for secondary text, Neon Green #A5F28C for profit numbers and key highlights, Electric Blue #2979FF exclusively for CTA buttons. Minimalist composition with generous negative space, Apple keynote-inspired lighting. Candlestick chart and algorithmic trading motifs. Mood: sophisticated, trustworthy, futuristic. No hype, no clutter. Create: a statistic-led ad. Top 50%: moody dark shot of a person's hands on a laptop keyboard, screen showing trading charts with green candles, warm ambient light from the screen. Middle: Jess Trading logo centered in white with thin horizontal rules on either side as a divider. Bottom 50%: Carbon Black (#101010) to pure black gradient. Large bold uppercase white sans-serif text: \"OUR BOT RUNS 24/7, FOLLOWS ITS RULES EVERY TIME, AND NEVER MAKES AN EMOTIONAL TRADE.\" Key phrases \"24/7\", \"EVERY TIME\", and \"NEVER\" highlighted in Neon Green (#A5F28C). The statement IS the headline. 4:5 aspect ratio.",
+      "aspect_ratio": "4:5",
+      "needs_product_images": false,
+      "notes": "Data-style headline. Removed false speed claim."
+    },
+    {
+      "template_number": 27,
+      "template_name": "benefit-checklist",
+      "prompt": "Premium fintech aesthetic on Carbon Black radial gradient background (#101010 center fading to #010101). Bold Inter-style sans-serif typography in white for headlines, Light Gray #D7D7D7 for secondary text, Neon Green #A5F28C for profit numbers and key highlights, Electric Blue #2979FF exclusively for CTA buttons. Minimalist composition with generous negative space, Apple keynote-inspired lighting. Candlestick chart and algorithmic trading motifs. Mood: sophisticated, trustworthy, futuristic. No hype, no clutter. Create: an information-dense benefit ad on Carbon Black (#101010) background, split composition. Left 45%: a dark stylized illustration of gold bars stacked with a subtle Neon Green (#A5F28C) wireframe candlestick chart rising behind them. Right 55%: Top: five Neon Green stars with \"Backtested breakout strategy\" in Light Gray. Jess Trading logo in white. Below: white sans-serif headline: \"Built for traders who want a system, not stress\". Then 4 checkmark benefit rows, each with a filled Neon Green circle checkmark + bold white text: \"Trades gold + 4 forex pairs automatically\", \"No coding or experience needed\", \"One-time payment — lifetime access\", \"Setup video + guide included\". Bottom right: Electric Blue #2979FF rounded CTA button reading \"START NOW — $147\". 1:1 aspect ratio.",
+      "aspect_ratio": "1:1",
+      "needs_product_images": false,
+      "notes": "Benefit checklist. Replaced fake review count with real backtest fact + multi-pair."
+    },
+    {
+      "template_number": 28,
+      "template_name": "feature-arrow-callout",
+      "prompt": "Premium fintech aesthetic on Carbon Black radial gradient background (#101010 center fading to #010101). Bold Inter-style sans-serif typography in white for headlines, Light Gray #D7D7D7 for secondary text, Neon Green #A5F28C for profit numbers and key highlights, Electric Blue #2979FF exclusively for CTA buttons. Minimalist composition with generous negative space, Apple keynote-inspired lighting. Candlestick chart and algorithmic trading motifs. Mood: sophisticated, trustworthy, futuristic. No hype, no clutter. Create: an annotation ad on Carbon Black (#101010) background. Top: italic serif headline \"Wall Street algorithms. Now in your hands.\" in white. Below in massive bold Neon Green (#A5F28C) sans-serif: \"FULLY AUTOMATED\". Center: a stylized dark illustration of a laptop displaying a trading dashboard with candlestick charts and a green profit curve. Four curved arrows in Neon Green pointing from the laptop outward to four benefit callout labels arranged around it in bold white text: \"Trades gold 24/7\", \"No coding needed\", \"Proven strategy\", \"One-time $147\". Arrows should feel editorial and clean, not rigid. Bottom: full-width Electric Blue #2979FF banner with \"GET LIFETIME ACCESS + FREE SETUP GUIDE\" in bold white. 1:1 aspect ratio.",
+      "aspect_ratio": "1:1",
+      "needs_product_images": false,
+      "notes": "Arrow annotation pointing to key features."
+    },
+    {
+      "template_number": 29,
+      "template_name": "ugc-viral-post",
+      "prompt": "Do NOT use ad layouts or polish. This should look completely native and organic. Create: a casual selfie of a man in mid-20s, hoodie, at a desk with monitors behind him, taken with iPhone front camera, slightly grainy, indoor lighting. Overlaid in the center of the frame: a realistic screenshot of a Reddit-style post in \"r/algotrading\" with a username and timestamp. Post title in bold: \"Why are people still manually trading in 2025?\". Post body: \"Genuine question. Automated systems don't sleep, don't panic-sell, don't FOMO into bad entries. If you already have a strategy, why sit there staring at charts all day instead of letting it run? Curious what people actually think.\". The person looks like he's reacting to it — NOT selling a product. No product visible, no brand logo, no CTA. The hook is the opinion. 9:16 aspect ratio.",
+      "aspect_ratio": "9:16",
+      "needs_product_images": false,
+      "notes": "UGC reaction to an opinion post — no fabricated product reviews, no branding."
+    },
+    {
+      "template_number": 30,
+      "template_name": "hero-statement-icon-bar",
+      "prompt": "Premium fintech aesthetic on Carbon Black radial gradient background (#101010 center fading to #010101). Bold Inter-style sans-serif typography in white for headlines, Light Gray #D7D7D7 for secondary text, Neon Green #A5F28C for profit numbers and key highlights, Electric Blue #2979FF exclusively for CTA buttons. Minimalist composition with generous negative space, Apple keynote-inspired lighting. Candlestick chart and algorithmic trading motifs. Mood: sophisticated, trustworthy, futuristic. No hype, no clutter. Create: a bold statement ad. Top 15%: Carbon Black (#101010) banner with massive bold white uppercase sans-serif headline: \"TRADE SMARTER.\" with a period for punch. Middle 55%: a lifestyle photo — person relaxed on a modern couch, phone in hand showing a trading app with green charts, natural warm light from a window, calm and confident expression. Bottom 25%: dark (#1A1A1A) background. Three evenly spaced icon-and-text benefit columns: a robot icon with \"AUTOMATED\", a chart icon with \"GOLD + 4 PAIRS\", an infinity icon with \"LIFETIME ACCESS\". Icons are simple Neon Green (#A5F28C) line-drawn in dark circles. Very bottom edge: Neon Green ticker bar with repeating text: \"AUTOMATED BREAKOUT TRADING\". 1:1 aspect ratio.",
+      "aspect_ratio": "1:1",
+      "needs_product_images": false,
+      "notes": "Statement + lifestyle + benefit icons. Removed unverifiable 'trusted worldwide'."
+    },
+    {
+      "template_number": 31,
+      "template_name": "comparison-grid",
+      "prompt": "Premium fintech aesthetic on Carbon Black radial gradient background (#101010 center fading to #010101). Bold Inter-style sans-serif typography in white for headlines, Light Gray #D7D7D7 for secondary text, Neon Green #A5F28C for profit numbers and key highlights, Electric Blue #2979FF exclusively for CTA buttons. Minimalist composition with generous negative space, Apple keynote-inspired lighting. Candlestick chart and algorithmic trading motifs. Mood: sophisticated, trustworthy, futuristic. No hype, no clutter. Create: a structured comparison grid ad on Carbon Black (#101010) background. Top row divided 50/50: Left: text \"MANUAL TRADING\" in Light Gray with a red down-arrow icon. Right: \"JESS TRADING BOT\" in Neon Green (#A5F28C) with a green up-arrow icon. Below: four horizontal rows spanning full width, each divided 50/50 by a thin Neon Green vertical line and separated by thin dark gray horizontal lines. Row 1: \"Emotional decisions\" vs \"100% rule-based\". Row 2: \"Limited to your screen time\" vs \"Runs 24/7 nonstop\". Row 3: \"Misses setups when you step away\" vs \"Catches every breakout in the window\". Row 4: \"Requires years of discipline\" vs \"Follows the plan automatically\". Left column text in muted gray, right column text in bold white. No images. Clean, premium, data-driven. 1:1 aspect ratio.",
+      "aspect_ratio": "1:1",
+      "needs_product_images": false,
+      "notes": "Data grid comparison. Removed false millisecond claim."
+    },
+    {
+      "template_number": 32,
+      "template_name": "ugc-story-bubbles",
+      "prompt": "Do NOT use ad layouts or polish. This must look like a real person's Instagram Story. Create: a casual iPhone photo of a man's hands typing on a laptop at a clean desk with a second monitor showing trading charts in the background. Natural overhead daylight, slightly warm, iPhone quality. Scattered across the frame: 5 text bubbles using Instagram Story's built-in highlighted text tool, varied highlight colors between bubbles. Bubble 1: \"algo trading\" large and bold. Bubble 2: \"most traders lose to emotions — not strategy\". Bubble 3: \"this bot trades the breakout 24/7 with zero emotion, and you don't need to code anything\". Bubble 4: \"set it up in 10 min, finally following my own plan\". Bubble 5: \"@jesstrading\". Should feel casual and hand-placed, not designed. 9:16 aspect ratio.",
+      "aspect_ratio": "9:16",
+      "needs_product_images": false,
+      "notes": "Instagram Story native feel. Removed 'legit'/'consistent results' endorsement claims."
+    },
+    {
+      "template_number": 33,
+      "template_name": "faux-press-article",
+      "prompt": "Create: a static ad designed to look like a real online finance news article screenshot. Top 25%: dark background with a realistic financial publication masthead in bold white serif text \"MARKETS INSIDER\" (do NOT use real publication names — this is a fictional masthead). Below: thin gray horizontal rule. Small gray text \"Latest\" left-aligned. Then: bold white serif headline spanning full width: \"'It changed how I trade': The $147 trading bot with hundreds of five-star reviews\". Bottom 60%: two side-by-side photos — one of a person smiling at their phone showing green trading charts in warm natural light, one of a laptop with a candlestick chart in a home office, both in casual lighting. Photos should look like real submissions, not studio. No brand logo. No CTA. Should look like an organic article screenshot. 4:5 aspect ratio.",
+      "aspect_ratio": "4:5",
+      "needs_product_images": false,
+      "notes": "DO NOT USE until real reviews/press exist — fake masthead + 'hundreds of reviews' (Meta/legal risk). Kept for reference only."
+    },
+    {
+      "template_number": 34,
+      "template_name": "faux-iphone-notes",
+      "prompt": "Create: a static ad disguised as an iPhone Notes app screenshot on a dark background. Top: realistic iOS status bar (time, signal bars, wifi icon, battery icon) in white text on black. Below: iOS Notes navigation — \"< All iCloud\" back arrow, share and menu icons. Below nav: small gray timestamp \"15 March 2025 09:22\". Main content area on dark (#1A1A1A) background (dark mode Notes): bold white headline \"Why I Stopped Manual Trading\". Below: 3 benefit rows, each with a Neon Green (#A5F28C) checkmark + white text: \"Runs 24/7 — I can't watch charts all day\", \"Zero emotions — my biggest weakness, gone\", \"One-time $147 — no subscription\". Bottom: small white text \"Jess Trading — jesstrading.xyz\". Clean dark mode Notes aesthetic. 1:1 aspect ratio.",
+      "aspect_ratio": "1:1",
+      "needs_product_images": false,
+      "notes": "Pattern interrupt — Notes screenshot. Domain corrected to .xyz."
+    },
+    {
+      "template_number": 35,
+      "template_name": "hero-visual-stat-bar",
+      "prompt": "Premium fintech aesthetic on Carbon Black radial gradient background (#101010 center fading to #010101). Bold Inter-style sans-serif typography in white for headlines, Light Gray #D7D7D7 for secondary text, Neon Green #A5F28C for profit numbers and key highlights, Electric Blue #2979FF exclusively for CTA buttons. Minimalist composition with generous negative space, Apple keynote-inspired lighting. Candlestick chart and algorithmic trading motifs. Mood: sophisticated, trustworthy, futuristic. No hype, no clutter. Create: a showcase ad on Carbon Black (#101010) radial gradient background. Top: large bold Neon Green (#A5F28C) uppercase sans-serif headline: \"THE SMARTEST WAY TO TRADE GOLD\". Below headline: Electric Blue #2979FF rounded CTA button with white text \"START NOW\". Center: a stylized dark illustration of gold bars with a glowing Neon Green algorithmic chart line rising above them — representing automated gold trading. Surrounding the visual: subtle particle effects or data points floating, creating depth and tech atmosphere. Bottom: a dark (#1A1A1A) rounded stat bar spanning the width with three metrics separated by thin vertical lines: \"24/7 AUTOMATED\" | \"GOLD (XAUUSD)\" | \"$147 LIFETIME\" in bold white text. Numbers large and dominant. 1:1 aspect ratio.",
+      "aspect_ratio": "1:1",
+      "needs_product_images": false,
+      "notes": "Hero visual with gold bars + algorithmic chart + stat bar."
+    },
+    {
+      "template_number": 36,
+      "template_name": "whiteboard-before-after",
+      "prompt": "This should look like a real person's photo, NOT an ad. Create: a lifestyle photo set in a modern home office. In the background: a small whiteboard propped up on a desk. On the whiteboard: two simple hand-drawn black marker illustrations side by side — left drawing labeled \"Manual Trading\" showing a stressed stick figure watching a screen with a red downward arrow, an arrow pointing right to a second drawing labeled \"Bot Trading\" showing a relaxed stick figure on a beach with a green upward arrow and a small robot icon. Below the drawings on the whiteboard: handwritten text in black marker \"Why are you still doing it the hard way?\". In the foreground: a person's hand pointing at the whiteboard, with a laptop visible on the desk showing trading charts. Shot on iPhone, natural desk lighting, casual and educational. 4:5 aspect ratio.",
+      "aspect_ratio": "4:5",
+      "needs_product_images": false,
+      "notes": "UGC whiteboard educational. No brand modifier — must look organic."
+    },
+    {
+      "template_number": 37,
+      "template_name": "promo-discount",
+      "prompt": "Premium fintech aesthetic on Carbon Black radial gradient background (#101010 center fading to #010101). Bold Inter-style sans-serif typography in white for headlines, Light Gray #D7D7D7 for secondary text, Neon Green #A5F28C for profit numbers and key highlights, Electric Blue #2979FF exclusively for CTA buttons. Minimalist composition with generous negative space, Apple keynote-inspired lighting. Candlestick chart and algorithmic trading motifs. Mood: sophisticated, trustworthy, futuristic. No hype, no clutter. Create: a promotional ad on Carbon Black (#101010) background. Top 12%: bold white uppercase sans-serif headline: \"LIMITED-TIME LAUNCH PRICE\". Upper-left: a Neon Green (#A5F28C) starburst badge rotated slightly, reading \"$147 — GOING UP TO $197 ON JULY 1\" in bold dark text. Center: a stylized dark visualization — abstract neural network / algorithm nodes connected by Neon Green lines, pulsing with data, representing the trading bot's logic. Moody, slightly dramatic lighting with Neon Green ambient glow. Bottom 20%: three benefit columns on a dark strip: \"24/7 Automated\" | \"Gold + 4 Pairs\" | \"Lifetime Access\". Icons in Neon Green circles. Very bottom: full-width Electric Blue #2979FF banner with bold white text: \"GET IT BEFORE THE PRICE GOES UP\". 1:1 aspect ratio.",
+      "aspect_ratio": "1:1",
+      "needs_product_images": false,
+      "notes": "Urgency/price-increase ad with real July 1 deadline."
+    },
+    {
+      "template_number": 38,
+      "template_name": "ugc-lifestyle-review-split",
+      "prompt": "Premium fintech aesthetic. Create: a vertical split social proof ad. Left 55%: a casual UGC-style photo of a young man in casual clothes, smiling, relaxed at a cafe or modern workspace, phone in hand showing green numbers, natural warm lighting. The person should look genuinely happy, not posed. Right 45%: solid Carbon Black (#101010) background. Top-right: small Neon Green (#A5F28C) sparkle accents. Center-right: Jess Trading logo in white, clean and prominent. Below logo: a dark (#1A1A1A) rounded-rectangle review card with five filled Neon Green stars at top, then italic text: \"Set it up in 10 minutes. Now it trades the breakout while I sleep.\" in white. Below the card: \"Lifetime Access — $147\" in Light Gray. Bottom center: small Neon Green sparkle accents. 4:5 aspect ratio.",
+      "aspect_ratio": "4:5",
+      "needs_product_images": false,
+      "notes": "UGC lifestyle + review card. 'Trades while I sleep', not 'profits'."
+    },
+    {
+      "template_number": 39,
+      "template_name": "curiosity-gap-hook",
+      "prompt": "Do NOT include any product, logo, or branding. Create: a scroll-stopping curiosity ad designed to look like a truncated social media post. Top 35%: Carbon Black (#101010) background with large bold white sans-serif text (heavy weight, tight leading): \"90% of traders lose money. The other 10% stopped trading manually. Here's what they do instead...\". The last few words followed by \"...more\" in lighter gray text, mimicking a truncated Facebook/Instagram caption that requires clicking \"more\" to expand. Bottom 65%: a slightly overhead photo of a person at a desk, laptop open showing red trading charts, head in hands, frustrated expression, dim moody lighting. Photo should feel real and editorial, not stock. Slightly shallow depth of field. No text on the photo. No product. No logo. No CTA. The entire purpose is to provoke curiosity and earn the click. 1:1 aspect ratio.",
+      "aspect_ratio": "1:1",
+      "needs_product_images": false,
+      "notes": "Pure curiosity bait. No branding at all."
+    },
+    {
+      "template_number": 40,
+      "template_name": "postit-note",
+      "prompt": "Create: a lifestyle photo set in a home office or desk setup. Soft natural daylight from a nearby window, slightly warm, naturally blurred background showing a monitor with trading charts. Frame is slightly off-center — feels found rather than composed. Slight natural sensor grain consistent with a phone camera. Center of frame: a laptop or monitor screen displaying a candlestick chart with green candles trending up. Stuck on the screen: a yellow square post-it note, slightly crooked. Realistic paper texture with a horizontal crease. Subtle curl at bottom-right corner. Held with a small piece of clear tape, slightly wrinkled. Handwritten in thick black marker, imperfect lowercase: \"set up the bot\" line break \"went to sleep\" line break \"it traded the breakout all night\" line break with a surprised emoji. No brand logo anywhere. Bottom center on a plain off-white strip: small plain lowercase sans-serif caption: \"jesstrading.xyz — automated breakout trading\". Casual, authentic, intriguing. 4:5 aspect ratio.",
+      "aspect_ratio": "4:5",
+      "needs_product_images": false,
+      "notes": "Post-it pattern interrupt. Domain .xyz, no guaranteed-profit punchline."
+    },
+    {
+      "template_number": 41,
+      "template_name": "verified-results-real",
+      "prompt": "Create: a clean results-showcase ad LAYOUT built to frame a REAL verified-performance screenshot (the founder's actual MyFXBook account). Carbon Black (#101010) background. Top: bold white sans-serif headline \"Live, verified results — check them yourself.\" with \"verified\" in Neon Green (#A5F28C). Center: a large rounded browser/device frame placeholder where the real MyFXBook screenshot will be composited in — do NOT generate, invent, or draw any numbers, charts, percentages, or equity curves; leave a clean empty framed placeholder area for the real screenshot. Below the frame: an Electric Blue #2979FF text-link element reading \"Verify on MyFXBook\". Bottom: Light Gray disclaimer \"Trading involves risk. Past performance does not guarantee future results.\" Jess Trading logo bottom right in white. 4:5 aspect ratio.",
+      "aspect_ratio": "4:5",
+      "needs_product_images": true,
+      "notes": "REAL PROOF AD. Composite the founder's actual MyFXBook screenshot into the frame manually (or via image-edit) — never let the model invent the numbers. Strongest, fully-honest ad."
+    },
+    {
+      "template_number": 42,
+      "template_name": "multi-pair",
+      "prompt": "Premium fintech aesthetic on Carbon Black radial gradient background (#101010 center fading to #010101). Bold Inter-style sans-serif typography. Neon Green #A5F28C for highlights, Electric Blue #2979FF for CTAs. Minimalist, premium, no hype. Create: a static ad on Carbon Black (#101010) background. Top: large bold white sans-serif headline \"Not just gold.\" with a second line in Neon Green (#A5F28C): \"5 markets. One breakout system.\". Center: five clean horizontal rows, each with a small Neon Green ticker label and a thin rising candlestick motif: \"XAUUSD\", \"EURUSD\", \"GBPUSD\", \"USDJPY\", \"EURJPY\". Each row shows a small range-to-breakout mini-diagram in Neon Green wireframe. Bottom: Light Gray subtext \"Pre-configured settings for every pair, included in the guide.\" and a small dark badge \"Lifetime Access | $147\" with Neon Green border. Jess Trading logo bottom right in white. 4:5 aspect ratio.",
+      "aspect_ratio": "4:5",
+      "needs_product_images": false,
+      "notes": "Multi-pair differentiator — 100% true, sets it apart from gold-only bots."
+    },
+    {
+      "template_number": 43,
+      "template_name": "founder-human",
+      "prompt": "This should feel human and credible, NOT a polished ad. Create: a portrait-style ad of the founder. A real-feeling photo of a man at a clean desk with a monitor showing MetaTrader 5 charts behind him, natural lighting, smart-casual, direct confident eye contact with the camera — approachable, not flashy. Carbon Black (#101010) negative space on one side for text. Overlaid in bold white sans-serif with key words in Neon Green (#A5F28C): \"I built this bot because I kept breaking my own rules.\". Below in Light Gray: \"— Jess, founder. Range breakout automation for MT5.\". Small Jess Trading logo. Premium but human. 4:5 aspect ratio.",
+      "aspect_ratio": "4:5",
+      "needs_product_images": true,
+      "notes": "Founder/human ad — the brand gets a face. Use a real photo of Jess if possible. Highest trust-builder for skeptical traders."
+    },
+    {
+      "template_number": 44,
+      "template_name": "how-it-works",
+      "prompt": "Premium fintech aesthetic on Carbon Black radial gradient background (#101010 center fading to #010101). Bold Inter-style sans-serif typography. Neon Green #A5F28C for highlights. Minimalist, premium, no hype. Create: an educational diagram ad on Carbon Black (#101010) background explaining the strategy in 3 clean steps. Top: white sans-serif headline \"How the breakout system works\". Center: a horizontal 3-step flow connected by thin Neon Green (#A5F28C) arrows. Step 1: a small candlestick chart with a highlighted box labeled \"1. It records the daily range\". Step 2: two pending-order lines above and below the box, labeled \"2. Places Buy Stop + Sell Stop\". Step 3: one line triggering with a green breakout candle and the other cancelling, labeled \"3. Breakout triggers, the other cancels\". Below the flow: Light Gray text \"All positions close at the session end. No black box — you see exactly what it does.\". Jess Trading logo bottom right in white. 1:1 aspect ratio.",
+      "aspect_ratio": "1:1",
+      "needs_product_images": false,
+      "notes": "Educational — explains the real mechanic. Builds trust with intermediate traders; positions the bot as transparent, not a black box."
+    },
+    {
+      "template_number": 45,
+      "template_name": "deadline-urgency",
+      "prompt": "Premium fintech aesthetic on Carbon Black radial gradient background (#101010 center fading to #010101). Bold Inter-style sans-serif typography. Neon Green #A5F28C for the price, Electric Blue #2979FF for the CTA. Minimalist, high-contrast, premium. Create: a clean urgency ad on Carbon Black (#101010) radial gradient background. Headline at top in white: \"Launch price ends July 1.\". Center: oversized bold pricing — \"$147\" in large Neon Green (#A5F28C) with a smaller \"then $197\" beside it in Light Gray to show the increase. Below the price: Light Gray subtext \"Lifetime license. One-time payment. No subscription.\". A subtle thin Neon Green horizontal divider. Bottom: Electric Blue #2979FF CTA button \"LOCK IN $147 NOW\". Jess Trading logo bottom right in white. Minimal, urgent but premium. 1:1 aspect ratio.",
+      "aspect_ratio": "1:1",
+      "needs_product_images": false,
+      "notes": "Clean deadline ad — the core pricing lever ($147 to $197 on July 1)."
+    },
+    {
+      "template_number": 46,
+      "template_name": "anti-hype-honest",
+      "prompt": "Premium fintech aesthetic on Carbon Black radial gradient background (#101010 center fading to #010101). Bold Inter-style sans-serif typography. Neon Green #A5F28C for the key line. Minimalist, premium, anti-hype. Create: a contrarian, confident typography ad on Carbon Black (#101010) background. No imagery — text does the work. Top: oversized bold white sans-serif headline reading \"This won't make you rich.\". Below, in Neon Green (#A5F28C), a second heavy line: \"It removes your worst trades.\". Below in Light Gray regular weight: \"No hype. No guaranteed returns. Just a backtested breakout system that follows the rules you can't always follow yourself — 24/7, with zero emotion.\". Bottom: a small dark badge \"Lifetime Access | $147\" with Neon Green border, and the Jess Trading logo. Bottom edge: Light Gray disclaimer \"Trading involves risk. Past performance does not guarantee future results.\". 1:1 aspect ratio.",
+      "aspect_ratio": "1:1",
+      "needs_product_images": false,
+      "notes": "Anti-hype honesty ad — leans into the transparency moat. Stands out in a niche full of get-rich claims; the most on-brand positioning."
+    }
+  ]
+}
