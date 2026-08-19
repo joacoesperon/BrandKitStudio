@@ -197,7 +197,7 @@ export default function Director() {
         } else if (event.type === 'error') {
           setError(event.message as string ?? 'Unknown error');
         } else {
-          setSteps((prev) => [...prev, event as Step]);
+          setSteps((prev) => [...prev, event as unknown as Step]);
         }
       });
     } catch (e) {
