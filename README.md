@@ -2,7 +2,7 @@
 
 An AI-powered content generation studio for brands: static ads, carousels, reels, and concept ads, plus two research agents (trend scouting and reel scriptwriting) and a Meta Ads Manager integration — all driven by a single, swappable brand identity.
 
-**[Live demo](#)** — runs in demo mode (see below): browse the UI and every tool, but content generation is disabled so visitors can't spend the deployed API keys. Clone the repo and add your own keys to generate for real.
+**[Live demo](https://brand-kit-studio.vercel.app/)** — runs in demo mode (see below): browse the UI and every tool, but content generation is disabled so visitors can't spend the deployed API keys. Clone the repo and add your own keys to generate for real.
 
 **Built for and used in production** to run the content pipeline of [**Jess Trading**](https://www.instagram.com/jesstradingbots/) — see [`case-study/jess-trading/`](case-study/jess-trading/) for the real prompt library behind that account.
 
